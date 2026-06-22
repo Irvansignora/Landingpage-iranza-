@@ -15,9 +15,18 @@
     "ctaPrimaryLink": "#produk",
     "ctaSecondaryText": "Chat Admin via WhatsApp",
     "stats": [
-      { "value": "2", "label": "Software Terintegrasi" },
-      { "value": "TER", "label": "PPh21 Otomatis Sesuai DJP" },
-      { "value": "Multi-Tenant", "label": "Siap Kelola Banyak Klien" }
+      {
+        "value": "2",
+        "label": "Software Terintegrasi"
+      },
+      {
+        "value": "TER",
+        "label": "PPh21 Otomatis Sesuai DJP"
+      },
+      {
+        "value": "Multi-Tenant",
+        "label": "Siap Kelola Banyak Klien"
+      }
     ]
   },
   "products": [
@@ -29,20 +38,89 @@
       "tagline": "Gaji karyawan & PPh21 selesai dalam hitungan klik.",
       "description": "Platform payroll yang hitung gaji, PPh21 metode TER, dan BPJS secara otomatis — lengkap dengan simulasi sebelum dikunci, rekonsiliasi Desember, dan export siap-upload ke Coretax DJP.",
       "features": [
-        { "title": "Hitung Gaji & PPh21 Otomatis", "description": "Metode TER sesuai aturan DJP terbaru. Gak perlu rumus Excel manual." },
-        { "title": "BPJS Otomatis", "description": "Kesehatan, JHT, JP, JKK, JKM langsung terhitung, rate bisa disesuaikan." },
-        { "title": "Simulasi Sebelum Final", "description": "Cek dulu hasil hitungan sebelum slip gaji dikunci ke karyawan." },
-        { "title": "Rekonsiliasi Desember", "description": "Hitung ulang pajak setahun otomatis, gak perlu hitung manual tiap akhir tahun." },
-        { "title": "Export Coretax Sekali Klik", "description": "Generate file bulk upload ke portal Coretax, NPWP otomatis dirapikan." },
-        { "title": "Kirim Slip Gaji Otomatis", "description": "Via WhatsApp atau Email — karyawan terima slip tanpa perlu login." },
-        { "title": "Import Karyawan dari Excel", "description": "Upload data ratusan karyawan sekali jalan, gak input satu-satu." },
-        { "title": "Multi-Perusahaan & Tim", "description": "Cocok buat kelola beberapa PT atau klien sekaligus dalam satu akun." }
+        {
+          "title": "Hitung Gaji & PPh21 Otomatis",
+          "description": "Metode TER sesuai aturan DJP terbaru. Gak perlu rumus Excel manual."
+        },
+        {
+          "title": "BPJS Otomatis",
+          "description": "Kesehatan, JHT, JP, JKK, JKM langsung terhitung, rate bisa disesuaikan."
+        },
+        {
+          "title": "Simulasi Sebelum Final",
+          "description": "Cek dulu hasil hitungan sebelum slip gaji dikunci ke karyawan."
+        },
+        {
+          "title": "Rekonsiliasi Desember",
+          "description": "Hitung ulang pajak setahun otomatis, gak perlu hitung manual tiap akhir tahun."
+        },
+        {
+          "title": "Export Coretax Sekali Klik",
+          "description": "Generate file bulk upload ke portal Coretax, NPWP otomatis dirapikan."
+        },
+        {
+          "title": "Kirim Slip Gaji Otomatis",
+          "description": "Via WhatsApp atau Email — karyawan terima slip tanpa perlu login."
+        },
+        {
+          "title": "Import Karyawan dari Excel",
+          "description": "Upload data ratusan karyawan sekali jalan, gak input satu-satu."
+        },
+        {
+          "title": "Multi-Perusahaan & Tim",
+          "description": "Cocok buat kelola beberapa PT atau klien sekaligus dalam satu akun."
+        }
       ],
-      "screenshots": [],
+      "screenshots": [
+        {
+          "url": "",
+          "caption": ""
+        },
+        {
+          "url": "",
+          "caption": ""
+        },
+        {
+          "url": "",
+          "caption": ""
+        }
+      ],
       "pricing": [
-        { "name": "1–10 Karyawan", "price": "Rp 99.000", "period": "/bulan", "features": ["Hitung gaji & PPh21 TER otomatis", "BPJS otomatis", "Export Coretax", "Kirim slip via WhatsApp"], "highlighted": false },
-        { "name": "11–25 Karyawan", "price": "Rp 199.000", "period": "/bulan", "features": ["Semua di paket 1–10", "Kirim slip via Email (bulk)", "Multi-user admin", "Import Excel karyawan"], "highlighted": true },
-        { "name": "26–50 Karyawan", "price": "Rp 349.000", "period": "/bulan", "features": ["Semua di paket 11–25", "Rekonsiliasi Desember", "Dukungan prioritas"], "highlighted": false }
+        {
+          "name": "1–10 Karyawan",
+          "price": "Rp 99.000",
+          "period": "/bulan",
+          "features": [
+            "Hitung gaji & PPh21 TER otomatis",
+            "BPJS otomatis",
+            "Export Coretax",
+            "Kirim slip via WhatsApp"
+          ],
+          "highlighted": false
+        },
+        {
+          "name": "11–25 Karyawan",
+          "price": "Rp 199.000",
+          "period": "/bulan",
+          "features": [
+            "Semua di paket 1–10",
+            "Kirim slip via Email (bulk)",
+            "Multi-user admin",
+            "Import Excel karyawan"
+          ],
+          "highlighted": true
+        },
+        {
+          "name": "26–50 Karyawan",
+          "price": "Rp 349.000",
+          "period": "/bulan",
+          "features": [
+            "Semua di paket 11–25",
+            "Rekonsiliasi Desember",
+            "Dukungan prioritas"
+          ],
+          "highlighted": false
+        }
       ]
     },
     {
@@ -53,30 +131,112 @@
       "tagline": "Stok, invoice, dan keuangan toko — rapi di satu tempat.",
       "description": "Aplikasi manajemen bisnis untuk UMKM: dari bikin invoice & quotation, kelola stok real-time, sampai pembukuan otomatis. Bisa kirim dokumen langsung ke WhatsApp pelanggan, dan tampilannya bisa dibranding sesuai identitas bisnis lo.",
       "features": [
-        { "title": "Invoice, Quotation & PO", "description": "Bikin dokumen profesional, kirim langsung ke WhatsApp customer atau supplier." },
-        { "title": "CRM Pelanggan", "description": "Semua data & riwayat transaksi pelanggan tersimpan rapi di satu tempat." },
-        { "title": "Stok & Gudang Real-Time", "description": "Tau persis barang masuk-keluar, lengkap kartu stok per item." },
-        { "title": "Retur Otomatis Sesuaikan Stok", "description": "Retur penjualan & pembelian langsung update stok, gak input dobel." },
-        { "title": "Hutang Piutang Terpantau", "description": "Tau siapa belum bayar dan kapan jatuh temponya, tanpa buka-buka catatan." },
-        { "title": "Pembukuan Terintegrasi", "description": "Transaksi otomatis tercatat ke jurnal, laporan keuangan gak perlu disusun manual." },
-        { "title": "Import Massal via Excel", "description": "Pindahin data stok, supplier, atau pelanggan lama tinggal upload file." },
-        { "title": "Branding Sendiri", "description": "Logo, warna, dan kop surat bisa disesuaikan dengan identitas bisnis lo." }
+        {
+          "title": "Invoice, Quotation & PO",
+          "description": "Bikin dokumen profesional, kirim langsung ke WhatsApp customer atau supplier."
+        },
+        {
+          "title": "CRM Pelanggan",
+          "description": "Semua data & riwayat transaksi pelanggan tersimpan rapi di satu tempat."
+        },
+        {
+          "title": "Stok & Gudang Real-Time",
+          "description": "Tau persis barang masuk-keluar, lengkap kartu stok per item."
+        },
+        {
+          "title": "Retur Otomatis Sesuaikan Stok",
+          "description": "Retur penjualan & pembelian langsung update stok, gak input dobel."
+        },
+        {
+          "title": "Hutang Piutang Terpantau",
+          "description": "Tau siapa belum bayar dan kapan jatuh temponya, tanpa buka-buka catatan."
+        },
+        {
+          "title": "Pembukuan Terintegrasi",
+          "description": "Transaksi otomatis tercatat ke jurnal, laporan keuangan gak perlu disusun manual."
+        },
+        {
+          "title": "Import Massal via Excel",
+          "description": "Pindahin data stok, supplier, atau pelanggan lama tinggal upload file."
+        },
+        {
+          "title": "Branding Sendiri",
+          "description": "Logo, warna, dan kop surat bisa disesuaikan dengan identitas bisnis lo."
+        }
       ],
-      "screenshots": [],
+      "screenshots": [
+        {
+          "url": "",
+          "caption": ""
+        },
+        {
+          "url": "",
+          "caption": ""
+        },
+        {
+          "url": "",
+          "caption": ""
+        }
+      ],
       "pricing": [
-        { "name": "Starter", "price": "Rp 79.000", "period": "/bulan", "features": ["1 user", "Invoice, Stok, CRM", "Kirim dokumen via WhatsApp"], "highlighted": false },
-        { "name": "Growth", "price": "Rp 149.000", "period": "/bulan", "features": ["Sampai 3 user", "Hutang Piutang & Pembukuan", "Import Excel"], "highlighted": true },
-        { "name": "Pro", "price": "Rp 299.000", "period": "/bulan", "features": ["User tanpa batas", "Branding sendiri (white-label)", "Dukungan prioritas"], "highlighted": false }
+        {
+          "name": "Starter",
+          "price": "Rp 79.000",
+          "period": "/bulan",
+          "features": [
+            "1 user",
+            "Invoice, Stok, CRM",
+            "Kirim dokumen via WhatsApp"
+          ],
+          "highlighted": false
+        },
+        {
+          "name": "Growth",
+          "price": "Rp 149.000",
+          "period": "/bulan",
+          "features": [
+            "Sampai 3 user",
+            "Hutang Piutang & Pembukuan",
+            "Import Excel"
+          ],
+          "highlighted": true
+        },
+        {
+          "name": "Pro",
+          "price": "Rp 299.000",
+          "period": "/bulan",
+          "features": [
+            "User tanpa batas",
+            "Branding sendiri (white-label)",
+            "Dukungan prioritas"
+          ],
+          "highlighted": false
+        }
       ]
     }
   ],
   "testimonials": [],
   "faq": [
-    { "question": "Apakah data bisnis saya aman?", "answer": "Setiap bisnis punya ruang data terpisah (multi-tenant), dan hanya tim lo yang bisa mengakses datanya." },
-    { "question": "Apakah ada paket trial?", "answer": "Ada. Hubungi admin kami via WhatsApp untuk aktivasi trial dan demo singkat sebelum berlangganan." },
-    { "question": "Bagaimana karyawan menerima slip gaji?", "answer": "Slip gaji bisa dikirim otomatis lewat WhatsApp atau Email — karyawan bisa lihat tanpa perlu bikin akun." },
-    { "question": "Bisa custom sesuai kebutuhan bisnis saya?", "answer": "Bisa. Hubungi kami untuk diskusi kebutuhan khusus, termasuk integrasi atau penyesuaian fitur." },
-    { "question": "Bagaimana cara berhenti berlangganan?", "answer": "Cukup hubungi admin kami via WhatsApp, tanpa kontrak mengikat jangka panjang." }
+    {
+      "question": "Apakah data bisnis saya aman?",
+      "answer": "Setiap bisnis punya ruang data terpisah (multi-tenant), dan hanya tim lo yang bisa mengakses datanya."
+    },
+    {
+      "question": "Apakah ada paket trial?",
+      "answer": "Ada. Hubungi admin kami via WhatsApp untuk aktivasi trial dan demo singkat sebelum berlangganan."
+    },
+    {
+      "question": "Bagaimana karyawan menerima slip gaji?",
+      "answer": "Slip gaji bisa dikirim otomatis lewat WhatsApp atau Email — karyawan bisa lihat tanpa perlu bikin akun."
+    },
+    {
+      "question": "Bisa custom sesuai kebutuhan bisnis saya?",
+      "answer": "Bisa. Hubungi kami untuk diskusi kebutuhan khusus, termasuk integrasi atau penyesuaian fitur."
+    },
+    {
+      "question": "Bagaimana cara berhenti berlangganan?",
+      "answer": "Cukup hubungi admin kami via WhatsApp, tanpa kontrak mengikat jangka panjang."
+    }
   ],
   "footer": {
     "text": "© 2026 Iranza. Dibuat untuk bisnis Indonesia."
