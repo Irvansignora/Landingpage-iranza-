@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Iranza Suite — Software Payroll & Operasional Bisnis Indonesia</title>
+<meta name="description" content="Iranza Payroll otomatis hitung gaji & PPh21. Iranza App rapikan stok, invoice, dan keuangan toko. Dua software, satu tim developer.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><rect width=%22100%22 height=%22100%22 rx=%2222%22 fill=%22%2307091A%22/><circle cx=%2250%22 cy=%2250%22 r=%2222%22 fill=%22%232BD9C9%22/></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@700;800&family=IBM+Plex+Mono:wght@500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="./assets/css/main.css">
+</head>
+<body>
+
+<nav class="nav" id="nav">
+  <div class="container nav-inner">
+    <a href="#top" class="brand" data-brand-logo><span data-brand-name>Iranza Suite</span></a>
+    <div class="nav-links">
+      <a href="#produk">Produk</a>
+      <a href="#fitur-payroll">Payroll</a>
+      <a href="#fitur-app">App Iranza</a>
+      <a href="#harga">Harga</a>
+      <a href="#faq">FAQ</a>
+    </div>
+    <div class="nav-cta">
+      <a class="btn btn-ghost btn-sm" href="#harga">Lihat Harga</a>
+      <a class="btn btn-primary btn-sm" id="hero-cta-secondary-nav" href="#">Chat Admin</a>
+      <button class="nav-burger" id="nav-burger" aria-label="Menu">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+      </button>
+    </div>
+  </div>
+  <div class="container">
+    <div class="nav-mobile" id="nav-mobile">
+      <a href="#produk">Produk</a>
+      <a href="#fitur-payroll">Payroll</a>
+      <a href="#fitur-app">App Iranza</a>
+      <a href="#harga">Harga</a>
+      <a href="#faq">FAQ</a>
+    </div>
+  </div>
+</nav>
+
+<header class="hero" id="top">
+  <div class="hero-mesh"></div>
+  <div class="container hero-inner">
+    <span class="eyebrow" id="hero-eyebrow">Software Bisnis Indonesia</span>
+    <h1 class="display" id="hero-h1"></h1>
+    <p class="lead center" id="hero-lead"></p>
+    <div class="hero-ctas">
+      <a class="btn btn-primary" id="hero-cta-primary" href="#produk"></a>
+      <a class="btn btn-ghost" id="hero-cta-secondary" href="#" target="_blank" rel="noopener"></a>
+    </div>
+
+    <div class="switcher-wrap reveal">
+      <div class="switcher-card">
+        <div style="display:flex;justify-content:center">
+          <div class="switcher-pills" id="switcher-pills"></div>
+        </div>
+        <div class="switcher-body" id="switcher-body"></div>
+      </div>
+    </div>
+
+    <div class="stats" id="hero-stats"></div>
+  </div>
+</header>
+
+<main id="produk">
+  <div id="products-wrap"></div>
+
+  <section class="section" id="harga">
+    <div class="container">
+      <div class="product-head reveal">
+        <span class="eyebrow">Harga</span>
+        <h2 class="display">Pilih Paket Sesuai Kebutuhan</h2>
+        <p class="lead center">Gak perlu komitmen jangka panjang. Bisa upgrade kapan saja sesuai pertumbuhan bisnis lo.</p>
+      </div>
+      <div id="pricing-wrap"></div>
+    </div>
+  </section>
+
+  <section class="section" id="testimonials-section">
+    <div class="container">
+      <div class="product-head reveal">
+        <span class="eyebrow">Kata Mereka</span>
+        <h2 class="display">Dipercaya Pelaku Bisnis Indonesia</h2>
+      </div>
+      <div class="testi-grid reveal" id="testi-grid"></div>
+    </div>
+  </section>
+
+  <section class="section" id="faq">
+    <div class="container">
+      <div class="product-head reveal">
+        <span class="eyebrow">FAQ</span>
+        <h2 class="display">Pertanyaan yang Sering Ditanyakan</h2>
+      </div>
+      <div class="faq-list reveal" id="faq-list"></div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="cta-band reveal">
+        <h2 class="display">Siap rapikan gaji dan operasional bisnis lo?</h2>
+        <p>Chat admin kami sekarang, gratis konsultasi paket yang paling cocok buat bisnis lo.</p>
+        <div class="hero-ctas">
+          <a class="btn btn-primary" id="cta-wa" href="#" target="_blank" rel="noopener">Chat Admin via WhatsApp</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="container footer-inner">
+    <div class="footer-brand" data-brand-logo><span data-brand-name>Iranza Suite</span></div>
+    <div class="footer-links">
+      <a id="footer-wa" href="#" target="_blank" rel="noopener">WhatsApp</a>
+      <a id="footer-email" href="#"></a>
+    </div>
+    <div class="footer-text" id="footer-text"></div>
+  </div>
+</footer>
+
+<script src="./assets/js/site.js"></script>
+<script>
+  // Mirror primary WhatsApp CTA into the nav button once config loads.
+  document.addEventListener('DOMContentLoaded', () => {
+    const sync = () => {
+      const src = document.getElementById('hero-cta-secondary');
+      const dst = document.getElementById('hero-cta-secondary-nav');
+      if (src && dst && src.href && src.href !== '#') { dst.href = src.href; dst.target = '_blank'; dst.rel = 'noopener'; }
+      else requestAnimationFrame(sync);
+    };
+    sync();
+  });
+</script>
+</body>
+</html>

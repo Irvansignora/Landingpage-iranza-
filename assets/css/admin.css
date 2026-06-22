@@ -1,0 +1,139 @@
+/* ============================================================
+   IRANZA SUITE — Admin panel styles
+   Light, practical editing UI. Deliberately different from the
+   dark public landing page so the two are never confused.
+   ============================================================ */
+:root{
+  --a-bg:#F4F5FA;
+  --a-card:#FFFFFF;
+  --a-border:#E3E6F0;
+  --a-text:#0F1430;
+  --a-muted:#6B7299;
+  --a-violet:#6C5CE7;
+  --a-gold:#D99A1C;
+  --a-cyan:#1AB6A8;
+  --a-danger:#E5484D;
+  --a-success:#16A34A;
+  --a-radius:14px;
+}
+*{box-sizing:border-box}
+body{
+  margin:0;background:var(--a-bg);color:var(--a-text);
+  font-family:'Inter',-apple-system,sans-serif;font-size:14.5px;line-height:1.55;
+  padding-bottom:80px;
+}
+h1,h2,h3,h4{font-family:'Plus Jakarta Sans',sans-serif;font-weight:800;letter-spacing:-.01em;margin:0}
+a{color:var(--a-violet)}
+.wrap{max-width:1080px;margin:0 auto;padding:0 22px}
+
+/* topbar */
+.topbar{
+  position:sticky;top:0;z-index:50;background:var(--a-card);
+  border-bottom:1px solid var(--a-border);padding:14px 0;
+}
+.topbar .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap}
+.topbar-brand{display:flex;align-items:center;gap:10px;font-weight:800;font-size:16px}
+.topbar-brand .pill{font-size:11px;font-family:'IBM Plex Mono',monospace;background:#EEF0FB;color:var(--a-violet);padding:3px 9px;border-radius:999px}
+.topbar-actions{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.status-text{font-size:12.5px;color:var(--a-muted)}
+.status-text.ok{color:var(--a-success)}
+.status-text.err{color:var(--a-danger)}
+
+/* buttons */
+.btn{
+  display:inline-flex;align-items:center;gap:7px;padding:10px 16px;border-radius:10px;
+  font-weight:700;font-size:13.5px;border:1px solid transparent;cursor:pointer;
+  transition:transform .12s ease, opacity .15s ease;
+}
+.btn:active{transform:scale(.97)}
+.btn-primary{background:var(--a-violet);color:#fff}
+.btn-primary:hover{opacity:.9}
+.btn-outline{background:#fff;border-color:var(--a-border);color:var(--a-text)}
+.btn-outline:hover{background:#F8F9FD}
+.btn-ghost{background:transparent;color:var(--a-muted)}
+.btn-danger{background:#FDEEEE;color:var(--a-danger)}
+.btn-sm{padding:7px 12px;font-size:12.5px}
+.btn:disabled{opacity:.5;cursor:not-allowed}
+
+/* layout */
+.shell{display:grid;grid-template-columns:220px 1fr;gap:30px;margin-top:28px}
+@media(max-width:860px){.shell{grid-template-columns:1fr}}
+.side-nav{display:flex;flex-direction:column;gap:3px;position:sticky;top:84px;align-self:start}
+.side-nav a{
+  padding:9px 14px;border-radius:9px;color:var(--a-muted);font-weight:600;font-size:13.5px;
+}
+.side-nav a:hover{background:#fff;color:var(--a-text)}
+.side-nav a.active{background:#fff;color:var(--a-violet);box-shadow:0 1px 0 var(--a-border)}
+
+.card{
+  background:var(--a-card);border:1px solid var(--a-border);border-radius:var(--a-radius);
+  padding:26px;margin-bottom:22px;
+}
+.card h2{font-size:18px;margin-bottom:4px}
+.card .hint{color:var(--a-muted);font-size:13px;margin-bottom:18px}
+.card + .card{margin-top:0}
+
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.grid3{display:grid;grid-template-columns:1fr 1fr 1fr;gap:14px}
+@media(max-width:640px){.grid2,.grid3{grid-template-columns:1fr}}
+
+.field{margin-bottom:14px}
+.field label{display:block;font-size:12.5px;font-weight:700;color:var(--a-muted);margin-bottom:6px;text-transform:uppercase;letter-spacing:.02em}
+.field input[type=text],.field input[type=url],.field input[type=email],.field textarea,.field select{
+  width:100%;padding:10px 12px;border:1px solid var(--a-border);border-radius:9px;
+  font-family:inherit;font-size:13.5px;color:var(--a-text);background:#FBFBFE;
+}
+.field input:focus,.field textarea:focus,.field select:focus{outline:2px solid var(--a-violet);outline-offset:0;border-color:var(--a-violet)}
+.field textarea{resize:vertical;min-height:64px}
+.field-row-actions{display:flex;justify-content:flex-end;margin-top:-4px;margin-bottom:14px}
+
+.product-tab-bar{display:flex;gap:8px;margin-bottom:18px}
+.product-tab-bar button{
+  padding:9px 16px;border-radius:9px;font-weight:700;font-size:13px;border:1px solid var(--a-border);background:#fff;color:var(--a-muted);
+}
+.product-tab-bar button.active{background:var(--a-violet);color:#fff;border-color:var(--a-violet)}
+
+.repeat-item{
+  border:1px solid var(--a-border);border-radius:11px;padding:16px;margin-bottom:10px;background:#FBFBFE;position:relative;
+}
+.repeat-item .del-row{position:absolute;top:10px;right:10px}
+.add-row{margin-top:4px}
+
+.shot-slots{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+@media(max-width:640px){.shot-slots{grid-template-columns:1fr}}
+.shot-slot{border:1px dashed var(--a-border);border-radius:11px;padding:12px;background:#FBFBFE;text-align:center}
+.shot-slot .thumb{
+  width:100%;aspect-ratio:16/10;border-radius:8px;background:#EEF0FB;display:flex;align-items:center;justify-content:center;
+  overflow:hidden;margin-bottom:10px;color:var(--a-muted);font-size:12px;
+}
+.shot-slot .thumb img{width:100%;height:100%;object-fit:cover}
+.shot-slot input[type=file]{display:none}
+.shot-slot .cap-input{margin-top:8px}
+.uploading{color:var(--a-violet);font-weight:700;font-size:12px}
+
+.checkbox-row{display:flex;align-items:center;gap:8px;margin-bottom:14px}
+.checkbox-row input{width:16px;height:16px}
+.checkbox-row label{font-size:13px;font-weight:600;color:var(--a-text);text-transform:none}
+
+.modal-overlay{
+  position:fixed;inset:0;background:rgba(10,12,30,.55);display:flex;align-items:center;justify-content:center;
+  z-index:200;padding:20px;
+}
+.modal-overlay.hidden{display:none}
+.modal-box{background:#fff;border-radius:16px;max-width:520px;width:100%;padding:28px;max-height:88vh;overflow:auto}
+.modal-box h3{margin-bottom:4px}
+.modal-box .hint{color:var(--a-muted);font-size:13px;margin-bottom:20px}
+.modal-actions{display:flex;justify-content:flex-end;gap:10px;margin-top:18px}
+.modal-section-title{font-size:12px;font-weight:800;text-transform:uppercase;color:var(--a-muted);margin:18px 0 8px;letter-spacing:.04em}
+.modal-section-title:first-child{margin-top:0}
+
+.banner{
+  border-radius:10px;padding:12px 14px;font-size:13px;margin-bottom:16px;
+}
+.banner.info{background:#EEF2FF;color:#3730A3}
+.banner.warn{background:#FFF7E6;color:#92660C}
+.banner.danger{background:#FDEEEE;color:var(--a-danger)}
+
+.preview-link{font-size:13px;color:var(--a-muted)}
+.toolbar-spacer{flex:1}
+code{background:#EEF0FB;padding:2px 6px;border-radius:5px;font-family:'IBM Plex Mono',monospace;font-size:12px}

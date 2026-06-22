@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex, nofollow">
+<title>Admin — Iranza Suite Landing Page</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@700;800&family=IBM+Plex+Mono:wght@500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="./assets/css/admin.css">
+</head>
+<body>
+
+<div class="topbar">
+  <div class="wrap">
+    <div class="topbar-brand">Iranza Suite <span class="pill">ADMIN</span></div>
+    <div class="topbar-actions">
+      <span class="status-text" id="status-text">Belum terhubung ke GitHub.</span>
+      <a class="preview-link" href="./index.html" target="_blank">Lihat halaman publik ↗</a>
+      <button class="btn btn-outline btn-sm" id="btn-conn">⚙️ Koneksi</button>
+      <button class="btn btn-outline btn-sm" id="btn-reload">↻ Muat dari GitHub</button>
+      <button class="btn btn-outline btn-sm" id="btn-download">⬇ Unduh JSON</button>
+      <button class="btn btn-primary" id="btn-publish">🚀 Publish ke GitHub</button>
+    </div>
+  </div>
+</div>
+
+<div class="wrap">
+  <div class="banner warn" id="banner-noconn">
+    Belum ada koneksi GitHub/Cloudinary tersimpan di browser ini. Klik <b>⚙️ Koneksi</b> dulu sebelum upload foto atau publish.
+  </div>
+
+  <div class="shell">
+    <nav class="side-nav" id="side-nav">
+      <a href="#sec-site" class="active">Identitas Situs</a>
+      <a href="#sec-hero">Hero / Headline</a>
+      <a href="#sec-products">Produk & Fitur</a>
+      <a href="#sec-pricing">Harga</a>
+      <a href="#sec-testimonials">Testimoni</a>
+      <a href="#sec-faq">FAQ</a>
+      <a href="#sec-footer">Footer</a>
+    </nav>
+
+    <div id="form-root">
+
+      <section class="card" id="sec-site">
+        <h2>Identitas Situs</h2>
+        <p class="hint">Nama brand, kontak WhatsApp, dan logo yang dipakai di seluruh halaman.</p>
+        <div class="grid2">
+          <div class="field"><label>Nama Situs</label><input type="text" id="f-site-title"></div>
+          <div class="field"><label>Email Kontak</label><input type="email" id="f-site-email"></div>
+        </div>
+        <div class="field"><label>Tagline Singkat (untuk tab browser)</label><input type="text" id="f-site-tagline"></div>
+        <div class="field"><label>Nomor WhatsApp (format 62..., tanpa + atau spasi)</label><input type="text" id="f-site-wa" placeholder="6281234567890"></div>
+        <div class="field">
+          <label>Logo (opsional)</label>
+          <div class="shot-slots" style="grid-template-columns:160px">
+            <div class="shot-slot" id="slot-logo">
+              <div class="thumb" id="slot-logo-thumb">Belum ada logo</div>
+              <input type="file" accept="image/*" id="slot-logo-input">
+              <button class="btn btn-outline btn-sm" type="button" id="slot-logo-btn">Upload Logo</button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="card" id="sec-hero">
+        <h2>Hero / Headline Utama</h2>
+        <p class="hint">Bagian paling atas halaman, yang pertama dilihat pengunjung.</p>
+        <div class="field"><label>Label Kecil (eyebrow)</label><input type="text" id="f-hero-eyebrow"></div>
+        <div class="grid2">
+          <div class="field"><label>Headline — Baris 1</label><input type="text" id="f-hero-h1a"></div>
+          <div class="field"><label>Headline — Baris 2 (warna gradient)</label><input type="text" id="f-hero-h1b"></div>
+        </div>
+        <div class="field"><label>Sub-headline</label><textarea id="f-hero-sub"></textarea></div>
+        <div class="grid2">
+          <div class="field"><label>Teks Tombol Utama</label><input type="text" id="f-hero-cta1text"></div>
+          <div class="field"><label>Teks Tombol Sekunder (WhatsApp)</label><input type="text" id="f-hero-cta2text"></div>
+        </div>
+        <div class="modal-section-title">Angka Statistik (3 kotak)</div>
+        <div id="hero-stats-list"></div>
+      </section>
+
+      <section id="sec-products">
+        <div class="card">
+          <h2>Produk &amp; Fitur</h2>
+          <p class="hint">Konten untuk masing-masing software yang dijual. Pilih tab produk di bawah.</p>
+          <div class="product-tab-bar" id="product-tab-bar"></div>
+          <div id="product-form"></div>
+        </div>
+      </section>
+
+      <section class="card" id="sec-pricing">
+        <h2>Harga</h2>
+        <p class="hint">Paket harga otomatis ikut tab produk yang sedang dipilih di atas. Geser ke section <b>Produk &amp; Fitur</b> untuk edit harga produk lain.</p>
+        <div id="pricing-form"></div>
+      </section>
+
+      <section class="card" id="sec-testimonials">
+        <h2>Testimoni</h2>
+        <p class="hint">Kosongkan kalau belum ada testimoni asli — section ini otomatis hilang dari halaman publik kalau daftarnya kosong. Jangan isi nama/testimoni yang tidak nyata.</p>
+        <div id="testi-form"></div>
+        <button class="btn btn-outline add-row" id="btn-add-testi" type="button">+ Tambah Testimoni</button>
+      </section>
+
+      <section class="card" id="sec-faq">
+        <h2>FAQ</h2>
+        <p class="hint">Pertanyaan yang sering ditanyakan calon pelanggan.</p>
+        <div id="faq-form"></div>
+        <button class="btn btn-outline add-row" id="btn-add-faq" type="button">+ Tambah FAQ</button>
+      </section>
+
+      <section class="card" id="sec-footer">
+        <h2>Footer</h2>
+        <div class="field"><label>Teks Copyright</label><input type="text" id="f-footer-text"></div>
+      </section>
+
+    </div>
+  </div>
+</div>
+
+<!-- Connection settings modal -->
+<div class="modal-overlay hidden" id="conn-modal">
+  <div class="modal-box">
+    <h3>⚙️ Koneksi GitHub &amp; Cloudinary</h3>
+    <p class="hint">Disimpan hanya di browser ini (localStorage) — tidak pernah ikut ter-commit ke repo.</p>
+
+    <div class="banner danger">
+      Gunakan GitHub <b>fine-grained personal access token</b> yang di-scope <b>khusus 1 repo ini</b>, dengan permission <b>Contents: Read and write</b> saja. Jangan pakai token classic dengan akses ke semua repo.
+    </div>
+
+    <div class="modal-section-title">GitHub</div>
+    <div class="grid2">
+      <div class="field"><label>Username / Org</label><input type="text" id="c-gh-owner" placeholder="iranza"></div>
+      <div class="field"><label>Nama Repo</label><input type="text" id="c-gh-repo" placeholder="iranza-landing"></div>
+    </div>
+    <div class="grid2">
+      <div class="field"><label>Branch</label><input type="text" id="c-gh-branch" placeholder="main"></div>
+      <div class="field"><label>Path File Config</label><input type="text" id="c-gh-path" placeholder="config.json"></div>
+    </div>
+    <div class="field"><label>Personal Access Token</label><input type="text" id="c-gh-token" placeholder="github_pat_..."></div>
+
+    <div class="modal-section-title">Cloudinary (upload foto)</div>
+    <div class="grid2">
+      <div class="field"><label>Cloud Name</label><input type="text" id="c-cld-cloud" placeholder="iranza-cloud"></div>
+      <div class="field"><label>Unsigned Upload Preset</label><input type="text" id="c-cld-preset" placeholder="landing-uploads"></div>
+    </div>
+
+    <div class="modal-actions">
+      <button class="btn btn-ghost" id="conn-cancel" type="button">Tutup</button>
+      <button class="btn btn-primary" id="conn-save" type="button">Simpan Koneksi</button>
+    </div>
+  </div>
+</div>
+
+<script src="./assets/js/admin.js"></script>
+</body>
+</html>
